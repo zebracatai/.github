@@ -19,6 +19,13 @@ Everything here plans the video first, shows its exact price, and generates only
 | Make videos from the terminal or a script | [zebracat-cli](https://github.com/zebracatai/zebracat-cli) | `brew install zebracatai/tap/zebracat` |
 | Copy a working example: Python, JavaScript, cURL, webhooks | [api-examples](https://github.com/zebracatai/api-examples) | |
 | Automate with n8n: Google Sheets, RSS, YouTube Shorts | [n8n-workflows](https://github.com/zebracatai/n8n-workflows) | import `workflow.json` |
+| Add a Zebracat step to your own n8n flows | [n8n-nodes-zebracat](https://github.com/zebracatai/n8n-nodes-zebracat) | community node `n8n-nodes-zebracat` |
+| Add a Zebracat step to Activepieces | [activepieces-piece-zebracat](https://github.com/zebracatai/activepieces-piece-zebracat) | piece `@zebracat/piece-zebracat` |
+| Give a LangChain agent video tools | [langchain-zebracat](https://github.com/zebracatai/langchain-zebracat) | `pip install langchain-zebracat` |
+| Give a CrewAI agent video tools | [crewai-zebracat](https://github.com/zebracatai/crewai-zebracat) | `pip install crewai-zebracat` |
+| Give a Vercel AI SDK app video tools | [zebracat-ai-sdk](https://github.com/zebracatai/zebracat-ai-sdk) | `npm install @zebracat/ai-sdk` |
+| Make a video from a GitHub workflow | [video-action](https://github.com/zebracatai/video-action) | `uses: zebracatai/video-action@v1` |
+| Run a faceless channel from a template | [faceless-channel-starter](https://github.com/zebracatai/faceless-channel-starter) | use the template |
 
 ## Connect an assistant in one line
 
